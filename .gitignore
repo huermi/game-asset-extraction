@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+
+# 运行时产物（不提交）
+logs/
+*.log
+_state.json
+asset_index.json
+audio_manifest.json
+
+# 数据目录（各项目实际运行时创建，不入库）
+00_raw/
+01_bundles/
+02_index/
+03_extracted/
+04_classified/
+
+# 系统
+.DS_Store
+Thumbs.db
+
+# 临时
+*.tmp
+_tmp/
